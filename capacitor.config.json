@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.bingopower",
+  "appName": "BINGO POWER",
+  "webDir": "android-web",
+  "bundledWebRuntime": false
+}

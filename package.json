@@ -1,0 +1,29 @@
+{
+  "name": "bingo",
+  "version": "1.0.0",
+  "description": "Execute `node server.mjs` nesta pasta e abra http://localhost:5173. Não exige instalação de dependências. O navegador precisa carregar o jogo uma vez por localhost/HTTPS para guardar a interface offline. Não abrir index.html diretamente pelo protocolo file. BINGO POWER é o nome deste projeto; a pasta atual continua `Bingo` para preservar os arquivos e os dados já criados.",
+  "main": "app.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/junior-ssp/bingo-power.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/junior-ssp/bingo-power/issues"
+  },
+  "homepage": "https://github.com/junior-ssp/bingo-power#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  }
+}
