@@ -28,6 +28,14 @@ O notebook desliga sozinho. Salvar os arquivos a cada alteração e manter este 
 - GitHub Pages não executa servidor multiplayer; internet pública exige hospedagem com backend, domínio/URL e custos ou infraestrutura definidos.
 - O logotipo definitivo ainda não foi enviado.
 
+## Cópias APK DEV em Downloads
+
+- Os builds DEV são copiados automaticamente para `C:\Users\dougl\Downloads`.
+- Arquivo: `BINGO-POWER-DEV.apk`, referente ao aplicativo principal BINGO POWER.
+- O script `copy-apks.ps1` copia os APKs existentes.
+- `npm run android:build` compila o APK DEV principal e tenta copiar ao final.
+- O Gradle Android também executa `copyApksDev` ao finalizar o build DEBUG.
+
 ## Decisões confirmadas
 
 - Bingo é um projeto independente. SINUCA é apenas referência visual e de experiência, incluindo o fluxo de PAÍS / IDIOMA. Não alterar o projeto SINUCA.

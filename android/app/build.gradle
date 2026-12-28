@@ -10,17 +10,6 @@ def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 android {
     namespace = "br.com.bingopower"
     compileSdk = rootProject.ext.compileSdkVersion
-    flavorDimensions "distribution"
-    productFlavors {
-        power {
-            dimension "distribution"
-            applicationId "br.com.bingopower"
-        }
-        onlinetest {
-            dimension "distribution"
-            applicationId "br.com.bingopower.onlinetest"
-        }
-    }
     defaultConfig {
         applicationId "br.com.bingopower"
         minSdkVersion rootProject.ext.minSdkVersion
@@ -61,4 +50,21 @@ try {
     }
 } catch(Exception e) {
     logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}
+
+tasks.register("copyApksDev") {
+    doLast {
+        def downloadDir = new File(System.getenv("USERPROFILE"), "Downloads")
+        downloadDir.mkdirs()
+        def source = new File(project.buildDir, "outputs/apk/debug/app-debug.apk")
+        def destination = new File(downloadDir, "BINGO-POWER-DEV.apk")
+        if (source.exists()) {
+            destination.bytes = source.bytes
+            logger.lifecycle("APK DEV copiado para: ${destination}")
+        }
+    }
+}
+
+afterEvaluate {
+    tasks.findByName("assembleDebug")?.finalizedBy("copyApksDev")
 }
