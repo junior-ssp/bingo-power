@@ -13,6 +13,21 @@ O notebook desliga sozinho. Salvar os arquivos a cada alteração e manter este 
 - Arquivos e localStorage existentes foram preservados; a pasta física continua `Bingo`.
 - Logotipo definitivo ainda depende do envio do usuário.
 
+## Progresso de implementação nesta sessão
+
+- Repositório principal criado: https://github.com/junior-ssp/bingo-power
+- Repositório legal criado: https://github.com/junior-ssp/bingo-power-legal
+- Termos e privacidade publicados no GitHub Pages.
+- Servidor local foi ampliado para ouvir na rede Wi-Fi e possui API de salas, entrada e sorteio.
+- Gerador de cartelas digitais e conferência básica de vitória foram iniciados no motor PWA.
+- Criação de sala, entrada e sorteio passaram em testes locais na porta 5180.
+
+## Limites externos ainda pendentes
+
+- APK DEV requer SDK Android/Gradle configurados e wrapper PWA ou Android nativo escolhido; o SDK existe no disco, mas não está configurado nas variáveis de ambiente.
+- GitHub Pages não executa servidor multiplayer; internet pública exige hospedagem com backend, domínio/URL e custos ou infraestrutura definidos.
+- O logotipo definitivo ainda não foi enviado.
+
 ## Decisões confirmadas
 
 - Bingo é um projeto independente. SINUCA é apenas referência visual e de experiência, incluindo o fluxo de PAÍS / IDIOMA. Não alterar o projeto SINUCA.

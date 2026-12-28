@@ -1,3 +1,4 @@
 backups/
+/legal/
 node_modules/
 *.log
